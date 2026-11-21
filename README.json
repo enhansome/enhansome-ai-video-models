@@ -15,11 +15,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-20T12:00:32Z",
+            "last_commit": "2026-11-21T12:26:02Z",
             "open_issues": 25,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 35536,
+            "stars": 35638,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -61,7 +61,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 586,
+            "stars": 587,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -271,7 +271,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "Wan-3.0-API",
-            "stars": 81,
+            "stars": 82,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -436,7 +436,7 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-11-14T08:48:14Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "awesome-uncensored-ai-video-models",
             "stars": 35,
@@ -481,7 +481,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "ai-creator-academy",
-            "stars": 31,
+            "stars": 33,
             "topics": [
               "ai",
               "ai-agents",
@@ -523,7 +523,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "awesome-minimax-h3-prompts",
-            "stars": 30,
+            "stars": 31,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -761,7 +761,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "Wan-3.0-Spicy-API",
-            "stars": 4,
+            "stars": 5,
             "topics": [
               "ai-video-api",
               "ai-video-generator",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-20T22:08:28.225Z",
+    "last_updated": "2026-11-21T20:47:43.116Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability.",
@@ -1056,7 +1056,7 @@
       "open_issues": 5,
       "owner": "Anil-matcha",
       "repo": "awesome-ai-video-models",
-      "stars": 216,
+      "stars": 217,
       "topics": [
         "ai-video",
         "ai-video-generator",
