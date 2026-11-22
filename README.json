@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-21T12:26:02Z",
-            "open_issues": 25,
+            "open_issues": 29,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 35638,
+            "stars": 35731,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -61,7 +61,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 587,
+            "stars": 588,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -481,7 +481,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "ai-creator-academy",
-            "stars": 33,
+            "stars": 34,
             "topics": [
               "ai",
               "ai-agents",
@@ -631,6 +631,48 @@
         },
         {
           "node_type": "item",
+          "title": "Text-To-Video-AI",
+          "description": "generate a finished video from a text prompt end-to-end",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Generate video from text using AI",
+            "homepage": "https://www.vadoo.tv/text-to-video-ai",
+            "id": 1409906698,
+            "language": "Jupyter Notebook",
+            "license": "MIT",
+            "last_commit": "2026-10-08T19:17:15Z",
+            "open_issues": 1,
+            "owner": "SamurAIGPT",
+            "repo": "Text-To-Video-AI",
+            "stars": 8,
+            "topics": [
+              "ai-api",
+              "ai-tools",
+              "ai-video",
+              "ai-video-generator",
+              "artificial-intelligence",
+              "generative-ai",
+              "image-to-video",
+              "image-to-video-generation",
+              "kling",
+              "muapi",
+              "nextjs",
+              "open-source",
+              "saas",
+              "sora",
+              "text-to-video",
+              "text-to-video-generation",
+              "veo",
+              "video-diffusion",
+              "video-editing",
+              "video-generation"
+            ]
+          },
+          "first_seen": "2026-10-09T20:00:45.870Z"
+        },
+        {
+          "node_type": "item",
           "title": "wan-3.0-comfyui",
           "description": "ComfyUI custom nodes for Wan 3.0 text-to-image, image edit, text-to-video, and image-to-video via MuAPI.",
           "children": [],
@@ -660,48 +702,6 @@
             ]
           },
           "first_seen": "2026-08-28T23:53:23.461Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Text-To-Video-AI",
-          "description": "generate a finished video from a text prompt end-to-end",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Generate video from text using AI",
-            "homepage": "https://www.vadoo.tv/text-to-video-ai",
-            "id": 1409906698,
-            "language": "Jupyter Notebook",
-            "license": "MIT",
-            "last_commit": "2026-10-08T19:17:15Z",
-            "open_issues": 1,
-            "owner": "SamurAIGPT",
-            "repo": "Text-To-Video-AI",
-            "stars": 7,
-            "topics": [
-              "ai-api",
-              "ai-tools",
-              "ai-video",
-              "ai-video-generator",
-              "artificial-intelligence",
-              "generative-ai",
-              "image-to-video",
-              "image-to-video-generation",
-              "kling",
-              "muapi",
-              "nextjs",
-              "open-source",
-              "saas",
-              "sora",
-              "text-to-video",
-              "text-to-video-generation",
-              "veo",
-              "video-diffusion",
-              "video-editing",
-              "video-generation"
-            ]
-          },
-          "first_seen": "2026-10-09T20:00:45.870Z"
         },
         {
           "node_type": "item",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T20:47:43.116Z",
+    "last_updated": "2026-11-22T20:56:34.433Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability.",
@@ -1056,7 +1056,7 @@
       "open_issues": 5,
       "owner": "Anil-matcha",
       "repo": "awesome-ai-video-models",
-      "stars": 217,
+      "stars": 218,
       "topics": [
         "ai-video",
         "ai-video-generator",
