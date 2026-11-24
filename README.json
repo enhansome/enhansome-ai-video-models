@@ -10,16 +10,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Uncensored Open-source alternative to AI video platforms — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+            "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
             "homepage": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T12:26:02Z",
+            "last_commit": "2026-11-23T10:41:27Z",
             "open_issues": 29,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 35731,
+            "stars": 35996,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -61,7 +61,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 588,
+            "stars": 590,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -103,7 +103,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "Seedance-2-API",
-            "stars": 363,
+            "stars": 364,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -184,7 +184,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-19T15:40:28Z",
-            "open_issues": 4,
+            "open_issues": 3,
             "owner": "Anil-matcha",
             "repo": "Flux-3-Dev-API",
             "stars": 183,
@@ -478,10 +478,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-15T03:57:04Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "ai-creator-academy",
-            "stars": 34,
+            "stars": 35,
             "topics": [
               "ai",
               "ai-agents",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T20:56:34.433Z",
+    "last_updated": "2026-11-24T02:01:37.522Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability.",
