@@ -16,10 +16,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-25T08:33:43Z",
-            "open_issues": 25,
+            "open_issues": 26,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 36453,
+            "stars": 36573,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -103,7 +103,7 @@
             "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "Seedance-2-API",
-            "stars": 364,
+            "stars": 365,
             "topics": [
               "ai-video-generation",
               "bytedance",
@@ -145,7 +145,7 @@
             "open_issues": 5,
             "owner": "Anil-matcha",
             "repo": "awesome-seedance-2.5-api-prompts",
-            "stars": 338,
+            "stars": 339,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -439,7 +439,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "awesome-uncensored-ai-video-models",
-            "stars": 35,
+            "stars": 36,
             "topics": [
               "ai-models",
               "ai-video",
@@ -481,7 +481,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "ai-creator-academy",
-            "stars": 35,
+            "stars": 36,
             "topics": [
               "ai",
               "ai-agents",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T23:31:45.701Z",
+    "last_updated": "2026-11-27T23:15:24.116Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability.",
@@ -1053,7 +1053,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-09-29T08:06:27Z",
-      "open_issues": 6,
+      "open_issues": 5,
       "owner": "Anil-matcha",
       "repo": "awesome-ai-video-models",
       "stars": 220,
