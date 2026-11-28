@@ -15,11 +15,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T08:33:43Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-28T13:36:23Z",
+            "open_issues": 29,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 36573,
+            "stars": 36700,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -61,7 +61,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 593,
+            "stars": 595,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -229,7 +229,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "awesome-flux-3-api-prompts",
-            "stars": 149,
+            "stars": 150,
             "topics": [
               "ai-image-generation",
               "ai-video",
@@ -523,7 +523,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "awesome-minimax-h3-prompts",
-            "stars": 31,
+            "stars": 32,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:15:24.116Z",
+    "last_updated": "2026-11-28T22:02:40.378Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability.",
