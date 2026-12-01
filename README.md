@@ -16,32 +16,48 @@ Unlike other lists that just dump links, this one answers the question developer
   <a href="https://www.youtube.com/watch?v=SOXsxqnQGlc"><b>📺 Best AI Video Generator (API) in 2026 (Quality, Price, Uncensored, Editing) →</b></a>
 </p>
 
+<!-- seedance-3-seo -->
+
+## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
+
+> **Status:** Seedance 3.0 (Seedance 3) API access through [MuAPI](https://muapi.ai/seedance-3) is being prepared and is listed as coming soon. This repo does not document Seedance 3 endpoints, model IDs, pricing or parameters until MuAPI publishes them. Everything else in this repo works today.
+
+**This repo:** a comparison of Seedance, Wan and MiniMax video models, including spicy routes.
+
+**Looking for the Seedance 3.0 API?** Follow [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) ⭐ 2,142 | 🐛 0 | 📅 2026-11-30 for the developer guide and SDK as the integration lands, and [awesome-seedance-3-api-prompts](https://github.com/SamurAIGPT/awesome-seedance-3-api-prompts) ⭐ 2 | 🐛 0 | 📅 2026-11-30 for Seedance 3 prompts. Get an API key at [muapi.ai/access-keys](https://muapi.ai/access-keys).
+
+**Looking for Seedance 3.0 Spicy (uncensored Seedance 3)?** "Spicy" is MuAPI's relaxed-moderation tier. A Seedance 3.0 Spicy route has not been announced. Until then, relaxed-moderation Seedance is available today as [Seedance 2.5 Spicy](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-11-30 and [Seedance 2 Spicy](https://github.com/Anil-matcha/Seedance-2-Spicy-API) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-30. This repo will be updated if a Seedance 3.0 Spicy tier ships.
+
+> ⚠️ **Content policy notice**: "Spicy" means reduced automated content-safety filtering, not an anything-goes endpoint. Output must still comply with MuAPI's and the underlying provider's terms and applicable law. Do not generate content involving minors, non-consensual imagery, or other prohibited material.
+
+<sub>Keywords: Seedance 3.0 API, Seedance 3 API, Seedance 3.0 API key, Seedance 3.0 text to video, Seedance 3.0 image to video, Seedance 3.0 Spicy, Seedance 3.0 Spicy API, uncensored Seedance 3.0.</sub>
+
 ## Related Projects
 
-* [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) ⭐ 36,889 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-28 — curated hub of open generative-media tools and pipelines
-* [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) ⭐ 597 | 🐛 2 | 🌐 Python | 📅 2026-08-02 — multi-scene AI micro-drama pipeline
-* [Seedance-2-API](https://github.com/Anil-matcha/Seedance-2-API) ⭐ 365 | 🐛 1 | 🌐 Python | 📅 2026-11-26 — Python wrapper for ByteDance Seedance 2
-* [awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts) ⭐ 339 | 🐛 5 | 📅 2026-11-15 — prompt library for Seedance 2.5
+* [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) ⭐ 37,111 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-30 — curated hub of open generative-media tools and pipelines
+* [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) ⭐ 2,142 | 🐛 0 | 📅 2026-11-30 — companion project for the next Seedance API generation.
+* [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) ⭐ 601 | 🐛 2 | 🌐 Python | 📅 2026-11-30 — multi-scene AI micro-drama pipeline
+* [Seedance-2-API](https://github.com/Anil-matcha/Seedance-2-API) ⭐ 366 | 🐛 0 | 🌐 Python | 📅 2026-11-30 — Python wrapper for ByteDance Seedance 2
+* [awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts) ⭐ 339 | 🐛 5 | 📅 2026-11-30 — prompt library for Seedance 2.5
 * [Flux-3-Dev-API](https://github.com/Anil-matcha/Flux-3-Dev-API) ⭐ 183 | 🐛 0 | 🌐 Python | 📅 2026-10-19 — Python wrapper for Black Forest Labs' FLUX 3 (Dev variant) — text-to-image, image-to-image, text-to-video, image-to-video
 * [awesome-flux-3-api-prompts](https://github.com/Anil-matcha/awesome-flux-3-api-prompts) ⭐ 150 | 🐛 2 | 📅 2026-10-19 — FLUX 3 API guide, prompts, and parameters
-* [Wan-3.0-API](https://github.com/Anil-matcha/Wan-3.0-API) ⭐ 83 | 🐛 0 | 🌐 Python | 📅 2026-11-26 — Python SDK and MCP server for Wan 3.0-compatible video generation.
+* [Wan-3.0-API](https://github.com/Anil-matcha/Wan-3.0-API) ⭐ 84 | 🐛 0 | 🌐 Python | 📅 2026-11-26 — Python SDK and MCP server for Wan 3.0-compatible video generation.
 * [Kling-4-API](https://github.com/Anil-matcha/Kling-4-API) ⭐ 59 | 🐛 0 | 🌐 Python | 📅 2026-10-22 — Python client and runnable examples for Kling video generation through MuAPI
 * [MiniMax-H3-API](https://github.com/Anil-matcha/MiniMax-H3-API) ⭐ 57 | 🐛 0 | 🌐 Python | 📅 2026-11-11 — Python SDK for MiniMax H3 text-to-video, image-to-video, and first/last-frame video generation.
-* [Seedance-3-API](https://github.com/Anil-matcha/Seedance-3-API) ⭐ 38 | 🐛 0 | 📅 2026-10-06 — companion project for the next Seedance API generation.
-* [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) ⭐ 38 | 🐛 0 | 📅 2026-10-15 — free curriculum teaching creators how to monetize the models compared in this list
-* [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) ⭐ 36 | 🐛 2 | 📅 2026-11-25 — Filtering-, access-, and licensing-focused companion catalog for local and hosted video model variants
+* [ai-creator-academy](https://github.com/Anil-matcha/ai-creator-academy) ⭐ 41 | 🐛 0 | 📅 2026-10-15 — free curriculum teaching creators how to monetize the models compared in this list
+* [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) ⭐ 37 | 🐛 2 | 📅 2026-11-30 — Filtering-, access-, and licensing-focused companion catalog for local and hosted video model variants
 * [awesome-minimax-h3-prompts](https://github.com/Anil-matcha/awesome-minimax-h3-prompts) ⭐ 33 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-15 — Prompt gallery with runnable MiniMax H3 video examples.
 * [awesome-uncensored-ai-models](https://github.com/Anil-matcha/awesome-uncensored-ai-models) ⭐ 17 | 🐛 2 | 📅 2026-11-24 — Index of the LLM, image, and video filtering-focused model catalogs
 * [Veo-4-API](https://github.com/Anil-matcha/Veo-4-API) ⭐ 12 | 🐛 0 | 🌐 Python | 📅 2026-08-02 — Python wrapper for Google Veo 4
 * [Text-To-Video-AI](https://github.com/SamurAIGPT/Text-To-Video-AI) ⭐ 9 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-10-08 — generate a finished video from a text prompt end-to-end
 * [wan-3.0-comfyui](https://github.com/Anil-matcha/wan-3.0-comfyui) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-10-15 — ComfyUI custom nodes for Wan 3.0 text-to-image, image edit, text-to-video, and image-to-video via MuAPI.
-* [Seedance-2.5-Spicy-API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-11-26 — Python SDK and MCP server for the relaxed-moderation Seedance 2.5 Spicy tier.
+* [Seedance-2.5-Spicy-API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-11-30 — Python SDK and MCP server for the relaxed-moderation Seedance 2.5 Spicy tier.
 * [Wan-3.0-Spicy-API](https://github.com/Anil-matcha/Wan-3.0-Spicy-API) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-11-26 — Python SDK and MCP server for the relaxed-moderation Wan 3.0 Spicy tier.
 * [Gemini-Omni-1.1-Flash-API](https://github.com/Anil-matcha/Gemini-Omni-1.1-Flash-API) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-08-27 — Python SDK and MCP server for Google's newly announced Gemini Omni 1.1 Flash update.
 * [awesome-gemini-4-pro](https://github.com/Anil-matcha/awesome-gemini-4-pro) ⭐ 4 | 🐛 0 | 📅 2026-10-28 — frontier Gemini use cases covering multimodal, visual, and agent workflows.
 * [Wan-3.0-Prime-API](https://github.com/Anil-matcha/Wan-3.0-Prime-API) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-09-28 — Python SDK and MCP server for the higher-fidelity Wan 3.0 Prime tier.
-* [Seedance-2-Spicy-API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-26 — Python SDK and MCP server for the relaxed-moderation Seedance 2 Spicy / 2 Mini Spicy tier.
-* [seedance-motion-control](https://github.com/Anil-matcha/seedance-motion-control) ⭐ 3 | 🐛 0 | 📅 2026-11-09 — compare Seedance 2 and 2.5 motion-control limits and use runnable Muapi examples
+* [Seedance-2-Spicy-API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-30 — Python SDK and MCP server for the relaxed-moderation Seedance 2 Spicy / 2 Mini Spicy tier.
+* [seedance-motion-control](https://github.com/Anil-matcha/seedance-motion-control) ⭐ 3 | 🐛 0 | 📅 2026-11-30 — compare Seedance 2 and 2.5 motion-control limits and use runnable Muapi examples
 * [Video-Utilities-API](https://github.com/Anil-matcha/Video-Utilities-API) ⭐ 2 | 🐛 0 | 📅 2026-10-01 — compare Muapi video upscaling and video-to-audio post-production endpoints.
 * [MuAPI video-generation docs](https://muapi.ai/docs/video-generation) — Use the models compared here through one unified API.
 * [MuAPI model playground](https://muapi.ai/playground) — Test video models before choosing an integration.
@@ -142,7 +158,7 @@ Post-process generated (or real) footage — upscale, interpolate, denoise.
 
 Don't trust a maker's own demo reel — check independent evals before committing:
 
-* **[VBench / VBench-2.0](https://github.com/Vchitect/VBench) ⭐ 1,861 | 🐛 75 | 🌐 Python | 📅 2026-08-21** — 16-dimension automated quality benchmark
+* **[VBench / VBench-2.0](https://github.com/Vchitect/VBench) ⭐ 1,864 | 🐛 75 | 🌐 Python | 📅 2026-08-21** — 16-dimension automated quality benchmark
 * **Artificial Analysis Video Arena** — Elo-style human-preference leaderboard across commercial + open models
 * **Video-Bench** — human-aligned evaluation suite
 
@@ -169,8 +185,8 @@ PRs welcome. When adding a model, keep the table columns filled — **a row with
 
 ***
 
-*Maintained alongside [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) ⭐ 36,889 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-28. Found it useful? ⭐ the repo.*
+*Maintained alongside [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) ⭐ 37,111 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-30. Found it useful? ⭐ the repo.*
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
