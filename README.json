@@ -15,11 +15,11 @@
             "id": 638513786,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:02:11Z",
+            "last_commit": "2026-12-02T08:55:54Z",
             "open_issues": 29,
             "owner": "Anil-matcha",
             "repo": "Open-Generative-AI",
-            "stars": 37111,
+            "stars": 37366,
             "topics": [
               "ai-image-generation",
               "ai-video-generation",
@@ -29,13 +29,13 @@
               "invideo-alternative",
               "kling-ai",
               "lipsync",
-              "litellm-alternative",
               "midjourney-alternative",
-              "muapi",
               "open-source",
               "openrouter-alternative",
+              "seedance-api",
               "seedance2",
               "sora-alternative",
+              "spicyapi",
               "text-to-image",
               "text-to-video",
               "uncensored",
@@ -61,7 +61,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "Seedance-3-API",
-            "stars": 2142,
+            "stars": 2147,
             "topics": [
               "ai-video",
               "ai-video-generation",
@@ -103,7 +103,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "Open-AI-Micro-Drama-Generator",
-            "stars": 601,
+            "stars": 603,
             "topics": [
               "agentic-ai",
               "ai-drama",
@@ -229,7 +229,7 @@
             "open_issues": 0,
             "owner": "Anil-matcha",
             "repo": "Flux-3-Dev-API",
-            "stars": 183,
+            "stars": 184,
             "topics": [
               "ai-image",
               "ai-image-generation",
@@ -481,7 +481,7 @@
             "open_issues": 2,
             "owner": "Anil-matcha",
             "repo": "awesome-uncensored-ai-video-models",
-            "stars": 37,
+            "stars": 38,
             "topics": [
               "ai-models",
               "diffusion-models",
@@ -684,7 +684,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-15T08:17:13Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "Anil-matcha",
             "repo": "wan-3.0-comfyui",
             "stars": 8,
@@ -1044,7 +1044,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:33:49.449Z",
+    "last_updated": "2026-12-02T12:56:35.948Z",
     "original_repository_info": {
       "archived": false,
       "description": "AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability. Seedance 3.0 API & Spicy updates.",
